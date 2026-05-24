@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        HF_TOKEN: ${HF_TOKEN:-}
+        HUGGING_FACE_HUB_TOKEN: ${HUGGING_FACE_HUB_TOKEN:-}
+    image: dcn-llm-agent-challenge:latest
+    ports:
+      - "${HOST_PORT:-7860}:7860"
+    env_file:
+      - .env
+    environment:
+      PORT: "7860"
+    restart: unless-stopped

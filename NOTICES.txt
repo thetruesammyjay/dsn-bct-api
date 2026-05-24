@@ -1,0 +1,5 @@
+Third-party data and services
+
+Yelp Academic Dataset is subject to Yelp's Dataset Agreement. Do not redistribute raw Yelp files in a public repository unless permitted by that agreement.
+
+Inference in this repository uses open Hugging Face models (e.g. sentence-transformers, Qwen) and precomputed embeddings on disk. No Microsoft Azure or other proprietary cloud LLM APIs are invoked by this code.
